@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>The Hangout by Ransara | Kurunegala, Sri Lanka</title>
+<meta id="metaDescription" name="description" content="The Hangout by Ransara, Kurunegala. Good Food • Great Vibes • Best Memories. Explore the menu, order via WhatsApp and request a table.">
+<meta id="ogTitle" property="og:title" content="The Hangout by Ransara, Kurunegala"><meta id="ogDescription" property="og:description" content="Good Food • Great Vibes • Best Memories"><meta property="og:type" content="restaurant"><meta id="ogImage" property="og:image" content="assets/icons/23.jpg"><meta id="ogImageAlt" property="og:image:alt" content="The Hangout by Ransara logo"><meta name="twitter:card" content="summary">
+<link rel="icon" type="image/jpeg" href="assets/icons/23.jpg">
+<script id="businessSchema" type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"The Hangout by Ransara","description":"The Hangout is a restaurant in Kurunegala with a modern, welcoming atmosphere, comfortable seating and friendly hospitality.","address":{"@type":"PostalAddress","streetAddress":"No. 136/B, Colombo Road","addressLocality":"Kurunegala","postalCode":"60000","addressCountry":"LK"},"telephone":"+94 37 494 1941","email":"hangoutlk@gmail.com","geo":{"@type":"GeoCoordinates","latitude":7.4810983,"longitude":80.3597382},"hasMap":"https://www.google.com/maps?q=7.4810983,80.3597382","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"10:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"10:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"22:00"}]}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+ <div class="wrap nav">
+  <a href="#home" class="brand" aria-label="The Hangout – home"><img src="assets/icons/23.jpg" width="160" height="56" data-logo></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+  <nav id="links" class="links" aria-label="Main">
+   <a href="#home">Home</a><a href="#about">About</a><a href="#menu">Our Menu</a><a href="#gallery">Gallery</a><a href="#reservations">Reservations</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+   <a href="#reservations" class="btn gold sm">Book a Table</a>
+  </nav>
+ </div>
+</header>
+<main id="main-content">
+<section class="hero" id="home">
+ <video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="assets/images/0.jpg"><source src="assets/videos/12.mp4" type="video/mp4"></video>
+ <div class="hero-in wrap reveal">
+  <p class="eyebrow" id="heroBusinessName">The Hangout by Ransara · Kurunegala</p>
+  <h1>Good Food. Great Vibes.<br>Unforgettable Moments.</h1>
+  <p class="lead">Relax, share a meal and make memories with us in Kurunegala.</p>
+  <div class="row"><a href="#menu" class="btn gold">Explore Menu</a><a href="#reservations" class="btn ghost">Reserve Table</a></div>
+  <p class="tagline">Good Food • Great Vibes • Best Memories</p>
+ </div>
+</section>
+
+<section class="sec" id="about"><div class="wrap two">
+ <div class="reveal"><p class="eyebrow">About</p><h2>A place to gather, eat and unwind</h2>
+  <p id="businessDescription">The Hangout is a restaurant in Kurunegala with a modern, welcoming atmosphere, comfortable seating and friendly hospitality.</p>
+  <p>A relaxed place to gather, enjoy a meal and spend time with family and friends.</p>
+  <ul class="ticks"><li>Welcoming atmosphere</li><li>Comfortable seating</li><li>Friendly hospitality</li></ul></div>
+ <figure class="reveal about-img"><img src="assets/images/Kurunegala.jpg" alt="The Hangout restaurant in Kurunegala" loading="lazy" decoding="async" width="800" height="600"><figcaption></figcaption></figure>
+</div></section>
+
+<section class="sec alt" id="menu"><div class="wrap">
+ <p class="eyebrow center">Our Menu</p><h2 class="center">Taste what we serve</h2>
+ <p class="note">Menu items and prices shown for preview only. Please contact our team to confirm the current menu and pricing.</p>
+ <div class="filters" id="filters" role="group" aria-label="Menu categories"></div>
+ <div class="menu-grid" id="menuGrid"></div><p class="msg" id="menuOrderMsg" role="status" aria-live="polite"></p>
+ <div class="cart" id="cart" hidden aria-live="polite"><strong>Your order</strong><ul id="cartList"></ul><p id="cartTotal"></p>
+  <div class="cart-form"><input id="oName" placeholder="Your name" autocomplete="name" aria-label="Your name"><input id="oPhone" type="tel" placeholder="Phone number" autocomplete="tel" aria-label="Phone number"></div>
+  <div class="row"><button class="btn wa" id="orderBtn" type="button">Send Order via WhatsApp</button><button class="btn line" id="clearCart" type="button">Clear</button></div><p class="msg" id="orderMsg" role="status"></p></div>
+</div></section>
+
+<section class="sec" id="gallery"><div class="wrap">
+ <p class="eyebrow center">Gallery</p><h2 class="center">Moments at The Hangout</h2>
+ <p class="note">A look around The Hangout. Select any photo to view it full screen.</p>
+ <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="sec alt" id="reservations"><div class="wrap two">
+ <div class="reveal"><p class="eyebrow">Reservations</p><h2>Request a table</h2>
+  <p>Send us your details. This creates a <strong>reservation request</strong>, not a confirmed booking. Your table is only confirmed once the restaurant replies and approves it.</p></div>
+ <form id="resForm" class="form reveal" novalidate>
+  <label>Name *<input name="name" required autocomplete="name" maxlength="80"></label>
+  <label>Contact number *<input name="phone" type="tel" required autocomplete="tel" maxlength="20"></label>
+  <label>Email *<input name="email" type="email" required autocomplete="email" maxlength="120"></label>
+  <div class="split"><label>Date *<input name="date" type="date" required></label><label>Time *<input name="time" type="time" required></label></div>
+  <label>Guests *<input name="guests" type="number" min="1" max="50" value="2" required></label>
+  <label>Special requests<textarea name="notes" rows="3" maxlength="400"></textarea></label>
+  <button class="btn gold" type="submit" id="resBtn">Request via WhatsApp</button>
+  <p class="msg" id="resMsg" role="status"></p>
+ </form>
+</div></section>
+
+<section class="sec" id="reviews"><div class="wrap">
+ <p class="eyebrow center">Reviews</p><h2 class="center">What guests say</h2>
+ <p class="note">We value honest feedback from every guest. Share your experience directly with our team.</p>
+ <div class="cards" id="revs"></div>
+</div></section>
+
+<section class="sec alt" id="contact"><div class="wrap">
+ <header class="location-heading reveal center"><p class="eyebrow">Location</p><h2>FIND US</h2>
+  <p class="location-subtitle">Visit The Hangout – Your Perfect Dining Destination</p></header>
+ <div class="contact-layout">
+ <div class="contact-details reveal">
+  <div class="business-contact-list" id="businessContact" aria-live="polite"><p class="muted">Business contact details are loading.</p></div>
+  <section class="hours-panel" aria-labelledby="hoursTitle">
+   <div class="hours-panel-heading"><h3 id="hoursTitle">Opening Hours</h3><span class="open-status" id="openStatus" aria-live="polite">Loading</span></div>
+   <p class="today-hours" id="todayHoursSummary">Today’s hours are loading.</p>
+   <ul class="hours-list" id="publicHours"></ul>
+   <div class="special-hours-public" id="publicSpecialHours"></div>
+  </section>
+  <div class="row"><a class="btn wa" data-wa id="publicWhatsapp" href="#">WhatsApp Us</a></div>
+  <div class="public-socials contact-socials" id="contactSocials"></div>
+  <form id="enqForm" class="form enquiry-form" novalidate><strong>Send an enquiry</strong>
+   <label>Name *<input name="name" required maxlength="80"></label><label>Phone or email *<input name="contact" required maxlength="120"></label>
+   <label>Message *<textarea name="msg" rows="3" required maxlength="500"></textarea></label>
+   <button class="btn line" type="submit">Send via WhatsApp</button><p class="msg" id="enqMsg" role="status"></p></form></div>
+ <div class="map-panel reveal">
+  <div class="map-heading"><div><p class="eyebrow" id="mapBusinessName">The Hangout by Ransara</p><p class="map-location" id="mapBusinessAddress">Loading business address…</p></div>
+   <a class="btn gold" id="directionsLink" href="https://www.google.com/maps/dir/?api=1&amp;destination=7.4810983%2C80.3597382" target="_blank" rel="noopener noreferrer">Get Directions</a></div>
+  <div class="map"><iframe id="businessMap" title="Interactive Google Maps location for The Hangout by Ransara" src="https://www.google.com/maps?output=embed&amp;q=7.4810983%2C80.3597382&amp;z=17" width="100%" height="520" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  <p class="map-caption" id="mapCoordinates">7.4810983° N, 80.3597382° E</p>
+ </div>
+ </div>
+</div></section>
+</main>
+<footer class="foot">
+ <div class="wrap footer-grid">
+  <section class="footer-brand"><img src="assets/icons/23.jpg" alt="The Hangout by Ransara" class="flogo" id="footerLogo" data-logo height="72"><h3 id="footerBusinessName">The Hangout by Ransara</h3><p id="footerDescription">Business information is loading.</p></section>
+  <nav class="footer-links" aria-label="Footer quick links"><h3>Quick Links</h3><a href="#home">Home</a><a href="#about">About Us</a><a href="#menu">Services &amp; Menu</a><a href="#gallery">Gallery</a><a href="#contact">Contact Us</a></nav>
+  <section class="footer-contact"><h3>Contact</h3><div id="footerContacts"><p class="muted">Contact information is loading.</p></div><div class="footer-hours" id="footerHours"></div></section>
+  <section class="footer-social-column"><h3>Follow Us</h3><div id="footerSocials" class="footer-socials"><p class="muted">Social profiles will appear when configured.</p></div></section>
+ </div>
+ <div class="wrap footer-bottom"><p class="small">© <span id="yr"></span> <span id="footerCopyrightName">The Hangout by Ransara</span>. All rights reserved. <a href="#admin">Staff</a></p><nav class="legal-links" aria-label="Legal"><a href="#privacy" id="privacyFooterLink" data-legal="privacy">Privacy Policy (Draft)</a><a href="#terms" id="termsFooterLink" data-legal="terms">Terms &amp; Conditions (Draft)</a></nav></div>
+</footer>
+<dialog class="legal-dialog" id="legalDialog" aria-labelledby="legalTitle">
+ <button class="legal-close" id="legalClose" type="button" aria-label="Close policy">×</button>
+ <p class="eyebrow" id="legalDraftLabel">Draft for review</p><h2 id="legalTitle"></h2><div id="legalContent" class="legal-content"></div>
+</dialog>
+<a class="wa-float" data-wa href="#" aria-label="Chat with Us on WhatsApp" title="Chat with Us on WhatsApp">
+ <svg class="wa-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3a12 12 0 0 0-10.2 18.3L4.2 28l6.9-1.8A12 12 0 1 0 16 3Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M12.1 10.2c-.3-.7-.7-.7-1-.7h-.8c-.3 0-.8.1-1.2.6-.4.4-1.5 1.5-1.5 3.6s1.5 4.1 1.7 4.4c.2.3 2.9 4.6 7.1 6.2 3.5 1.4 4.2 1.1 5 .9.8-.1 2.5-1 2.9-2 .4-1 .4-1.9.3-2.1-.1-.2-.4-.3-.9-.6-.5-.2-2.5-1.2-2.9-1.3-.4-.2-.7-.2-1 .2-.3.5-1.1 1.3-1.4 1.6-.3.3-.5.3-1 .1-.5-.2-1.9-.7-3.6-2.2-1.3-1.2-2.2-2.6-2.5-3.1-.3-.5 0-.7.2-1 .2-.2.5-.6.7-.8.2-.3.3-.5.5-.8.2-.3.1-.6 0-.8-.1-.2-.9-2.2-1.2-3Z" fill="currentColor"/></svg>
+ <span class="wa-label">WhatsApp</span><span class="wa-tooltip" aria-hidden="true">Chat with Us on WhatsApp</span>
+</a>
+<button class="totop" id="totop" aria-label="Back to top" hidden>↑</button>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer" aria-describedby="lbCounter">
+ <button class="lb-close" id="lbClose" type="button" aria-label="Close photo viewer">×</button>
+ <button id="lbPrev" class="nv l" type="button" aria-label="Previous image">←</button>
+ <img id="lbImg" alt="" draggable="false">
+ <button id="lbNext" class="nv r" type="button" aria-label="Next image">→</button>
+ <span class="lb-counter" id="lbCounter" aria-live="polite"></span>
+</div>
+</div>
+
+<!-- ADMIN VIEW (opens at #admin) -->
+<div id="admin" hidden><div class="wrap adm">
+ <div class="admin-notice" id="admBanner"></div>
+ <div class="row admin-title-row"><h1>Staff Dashboard</h1><a class="btn line sm" href="#home">← Website</a></div>
+ <form id="admLogin" class="form admin-login" novalidate><strong>Administrator sign-in</strong><p id="authConfigMessage" class="muted">Connect the Firebase project to enable secure administration.</p>
+  <label>Email<input id="aEmail" type="email" autocomplete="username" required></label><label>Password<input id="aPass" type="password" autocomplete="current-password" required></label>
+  <div class="row"><button class="btn gold" id="aSignIn" type="submit">Sign in</button><button class="btn line" id="aReset" type="button">Reset password</button></div><p class="msg" id="aMsg" role="status" aria-live="polite"></p></form>
+ <section id="admMain" hidden>
+  <div class="admin-actions"><div class="tabs" role="tablist" aria-label="Dashboard sections"><button data-t="bs" class="on" role="tab" aria-selected="true">Business Settings</button><button data-t="ov" role="tab" aria-selected="false">Overview</button><button data-t="rs" role="tab" aria-selected="false">Reservations</button><button data-t="mn" role="tab" aria-selected="false">Menu</button><button data-t="en" role="tab" aria-selected="false">Enquiries</button></div><button class="btn line sm" id="adminSignOut" type="button">Sign out</button></div>
+  <div id="t-bs">
+   <p class="admin-note">Edits publish to the public website through Firebase Firestore. Changes are shared live after saving.</p>
+   <form id="businessForm" class="business-settings-form">
+    <fieldset><legend>Business profile</legend><div class="settings-grid">
+     <label>Business name *<input id="bsName" required maxlength="100"></label>
+     <label>Business email<input id="bsEmail" type="email" maxlength="160"></label>
+     <label class="span-two">Short description<textarea id="bsDescription" rows="3" maxlength="500"></textarea></label>
+     <label class="span-two">Business address *<textarea id="bsAddress" rows="2" required maxlength="300"></textarea></label>
+     <label>Main phone<input id="bsPhone" type="tel" maxlength="30"></label>
+     <label>Alternative phone<input id="bsAlternativePhone" type="tel" maxlength="30"></label>
+     <label>WhatsApp number<input id="bsWhatsapp" type="tel" maxlength="30"></label>
+     <label>Website URL<input id="bsWebsite" type="url" maxlength="300" placeholder="https://"></label>
+     <label class="span-two">Google Maps location URL<input id="bsMapsUrl" type="url" maxlength="500" placeholder="Google Maps share URL"></label>
+     <label class="span-two">Map coordinates (latitude, longitude) *<input id="bsCoordinates" required value="7.4810983, 80.3597382" placeholder="7.4810983, 80.3597382"></label>
+     <div class="logo-setting span-two"><label for="bsLogoFile">Business logo (PNG, JPEG, or WebP; up to 5 MB)</label><div class="logo-setting-row"><img id="bsLogoPreview" src="assets/icons/23.jpg" alt="Current business logo"><input id="bsLogoFile" type="file" accept="image/png,image/jpeg,image/webp"></div></div>
+    </div></fieldset>
+    <fieldset><legend>Opening hours <small>(Sri Lanka time)</small></legend><div id="bsHours" class="hours-editor"></div></fieldset>
+    <fieldset><legend>Special dates</legend><p class="muted">Add a holiday closure or date-specific opening hours. These override the regular schedule for that date.</p>
+     <div class="special-hours-form"><label>Date<input id="specialDate" type="date"></label><label>Note<input id="specialLabel" maxlength="80" placeholder="Holiday or event"></label><label class="closed-toggle"><input id="specialClosed" type="checkbox"> Closed</label><label>Opens<input id="specialOpen" type="time"></label><label>Closes<input id="specialClose" type="time"></label><button class="btn line sm" id="addSpecialHours" type="button">Add date</button></div>
+     <ul id="specialHoursList" class="special-hours-editor-list"></ul>
+    </fieldset>
+    <fieldset><legend>Social media</legend><p class="muted">Only enabled profiles with a valid URL appear publicly.</p><div id="bsSocials" class="social-settings"></div></fieldset>
+    <fieldset><legend>Policy links (optional)</legend><div class="settings-grid"><label>Privacy Policy URL<input id="bsPrivacyUrl" type="url" placeholder="Leave blank to show the review draft"></label><label>Terms &amp; Conditions URL<input id="bsTermsUrl" type="url" placeholder="Leave blank to show the review draft"></label></div></fieldset>
+    <div class="row"><button class="btn gold" id="businessSave" type="submit">Save and publish</button><p class="msg" id="businessSaveMsg" role="status" aria-live="polite"></p></div>
+   </form>
+  </div>
+  <div id="t-ov" hidden><div class="k" id="kpi"></div></div>
+  <div id="t-rs" hidden><div class="bar"><input id="q" type="search" placeholder="Search name, phone, reference" aria-label="Search"><input id="fd" type="date" aria-label="Filter by date"><select id="fs" aria-label="Status"><option value="">All statuses</option><option>Pending</option><option>Confirmed</option><option>Rejected</option><option>Cancelled</option></select></div><div class="tw"><table><thead><tr><th>Ref</th><th>Customer</th><th>Phone</th><th>Date / time</th><th>Guests</th><th>Status</th><th>Update</th></tr></thead><tbody id="rows"></tbody></table></div></div>
+  <div id="t-mn" hidden><form id="mForm" class="form bar2"><input name="name" placeholder="Item name" required><select name="cat" id="mCat"></select><input name="price" type="number" min="0" placeholder="Price LKR" required><input name="desc" placeholder="Description"><button class="btn gold sm" type="submit">Add item</button></form><div class="tw"><table><thead><tr><th>Item</th><th>Category</th><th>Price (LKR)</th><th>Available</th></tr></thead><tbody id="mRows"></tbody></table></div></div>
+  <div id="t-en" hidden><div class="tw"><table><thead><tr><th>Name</th><th>Contact</th><th>Message</th><th>Status</th></tr></thead><tbody id="eRows"></tbody></table></div></div>
+ </section>
+</div></div>
+<script defer src="script.js"></script>
+</body>
+</html>
